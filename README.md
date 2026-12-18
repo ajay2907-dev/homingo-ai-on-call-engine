@@ -9,6 +9,8 @@
 
 TrinetraAI is a full-stack incident management, AI investigation, and human-review platform that helps software and on-call engineers diagnose operational failures faster without surrendering control to unsafe automation. It consolidates service telemetry and incident records, runs evidence-grounded root-cause analysis with explicit confidence and uncertainty reporting, and enforces an advisory human-in-the-loop review gate backed by an immutable SQLite audit trail.
 
+demo video: https://youtu.be/KebhlqDkjeo?si=cmbMzMVoxLheLb1o
+
 ---
 
 ## Table of Contents
